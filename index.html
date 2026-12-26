@@ -14,7 +14,7 @@ h1{font-size:clamp(32px,7vw,58px);line-height:1.05;color:var(--deep);margin:8px 
 /* Милые эффекты вокруг питомцев */
 .pet{position:relative;overflow:visible;isolation:isolate}
 .pet-fx{position:absolute;z-index:5;left:50%;top:42%;pointer-events:none;font-size:clamp(17px,4vw,27px);line-height:1;filter:drop-shadow(0 2px 5px #160b20aa);animation:petSparkle 1.15s cubic-bezier(.16,.72,.28,1) forwards;--dx:0px;--dy:-70px;--spin:0deg}
-@keyframes petSparkle{0%{opacity:0;transform:translate(-50%,-20%) scale(.25) rotate(0)}18%{opacity:1;transform:translate(calc(-50% + var(--dx)*.2),-45%) scale(1.25) rotate(calc(var(--spin)*.25))}100%{opacity:0;transform:translate(calc(-50% + var(--dx)),var(--dy)) scale(.65) rotate(var(--spin))}}
+@keyframes petSparkle{0%{opacity:0;transform:translate(-50%,-20%) scale(.2) rotate(0)}18%{opacity:1;transform:translate(-50%,-55%) scale(1.3) rotate(12deg)}100%{opacity:0;transform:translate(var(--dx),var(--dy)) scale(.65) rotate(var(--spin))}}
 .pet.fx-pop{animation:petCardPop .42s ease}
 @keyframes petCardPop{0%,100%{box-shadow:0 7px 20px #c45c8212}45%{box-shadow:0 0 0 3px #ff9acb88,0 0 28px #ff70b788}}
 @media(prefers-reduced-motion:reduce){.pet-fx,.pet.fx-pop{animation-duration:.01ms!important;animation-iteration-count:1!important}}
